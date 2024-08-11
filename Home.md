@@ -8,4 +8,4 @@ featuring 5 blocks in the moment.
 ## JS Tester
 
 Has 3 options, to edit the code, change the settings and run the code.
-The only setting is activating the [https://github.com/Alstin112/Context/wiki/Safe-Mode](Safe Mode) for this building.
+The only setting is activating the [Safe Mod](https://github.com/Alstin112/Context/wiki/Safe-Mode) for this building.
